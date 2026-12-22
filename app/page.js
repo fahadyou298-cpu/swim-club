@@ -6,7 +6,7 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <h1>Pick a season, we'll teach the swimming.</h1>
+        <h1>Swim Club — Season 2</h1>
         <p>Small groups, friendly coaches, and a warm pool. Choose a season to sign up your child.</p>
       </section>
       <Steps current={1} />
